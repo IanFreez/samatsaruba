@@ -1,0 +1,517 @@
+GET #Buat akun guru yang login, misal yg login akunnya guru, bisa panggilen ini buat liat dia guru mata pelajaran apa aja
+https://ianono.my.id/guru/mapel 
+
+Header : Bearer token
+
+Return :
+{
+    "success": true,
+    "data": [
+        {
+            "id_guru_mapel": 31,
+            "kode_mapel": "A003",
+            "nama_mapel": "BTQ"
+        },
+        {
+            "id_guru_mapel": 28,
+            "kode_mapel": "A004",
+            "nama_mapel": "SKI"
+        },
+        {
+            "id_guru_mapel": 29,
+            "kode_mapel": "A005",
+            "nama_mapel": "Aqidah Akhlak"
+        },
+        {
+            "id_guru_mapel": 30,
+            "kode_mapel": "A006",
+            "nama_mapel": "Aswaja"
+        }
+    ]
+}
+
+GET
+https://ianono.my.id/guru
+
+Return :
+{
+    "success": true,
+    "data": [
+        {
+            "id_guru": "0a1fb623-9bc5-4e5a-a77d-371a54a44db0",
+            "nama": "NUR' AINIA, S. Pd",
+            "nip": "0000000006",
+            "id_akun": "lFjXzWoPTxVhKP2GGj00U9NYAjx2",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "11cdbb9c-f262-4791-8851-dfd0f79e7cd3",
+            "nama": "HANIK FARICHAH, S.Pd.",
+            "nip": "0000000011",
+            "id_akun": "9bY3TAL3wpcO8IP0guJnBej4sXI3",
+            "kode_kelas": "9C2025",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "11e9983f-616c-4a46-98b5-5f8d9bb8404b",
+            "nama": "MOCH. ARIF ABDURACHMAN, S.Hum",
+            "nip": "0000000005",
+            "id_akun": "ggnVMdoNnfUf7wc7D54QkuxF60J2",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "L",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "36949f9d-70ed-4c75-b566-0ba398741b0e",
+            "nama": "MOHAMAD MUHAIMINUL AZIZ, S.Ag",
+            "nip": "0000000003",
+            "id_akun": "71uDaoBcCiWfuBI6SVL203qfiM12",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "Sidoarjo",
+            "tanggal_lahir": "1999-07-23T17:00:00.000Z",
+            "jenis_kelamin": "L",
+            "alamat": "Medaeng Kulon RT 23 RW 08 Kedungturi, Taman - Sidoarjo",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "39d98893-7372-47a2-b1db-fbd07a8ffdeb",
+            "nama": "SRI HARTINI, S. Pd",
+            "nip": "0000000002",
+            "id_akun": "G9nSMpDoVZVGCM1kcrFfrbga8Um2",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "Sragen",
+            "tanggal_lahir": "1988-10-21T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "Kebraon II Gg. Apel 91 Surabaya",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "3eead816-3ce7-4212-9e64-b0fd4fed3aa8",
+            "nama": "YUNITA SAFITRI, S.Pd.Gr",
+            "nip": "0000000020",
+            "id_akun": "7n4Qo1v5KmXx0Elkq8AtRUA6Cp32",
+            "kode_kelas": "8E2025",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "407c1bc9-81a1-40a8-be8e-c66bbb0e7148",
+            "nama": "LAILATUL HIDAYATI, S.Pd",
+            "nip": "0000000023",
+            "id_akun": "qhoKqCJhpFfVY0H46k7NL4CEVdx2",
+            "kode_kelas": "7C2025",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "47c405fd-9036-402d-999f-1f8169f74fb8",
+            "nama": "ZAINUL ARIFIN, S.Pd",
+            "nip": "0000000027",
+            "id_akun": "fBhbjuEsNgPuhCHaFhlF9uaVeDv1",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "L",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "4f059055-2edd-4615-9101-d2444ea621db",
+            "nama": "NISWATUN CHASANAH, S.Pd",
+            "nip": "0000000029",
+            "id_akun": "RO8txTtXCCUY2XqSwQjfD4siKcj1",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "5c4e58b3-a1cb-4535-ab8b-7e06f35b4b3d",
+            "nama": "SYAFRIDA MASRIFAH, S.Pd",
+            "nip": "0000000021",
+            "id_akun": "fh0baGSxb2ad4W6hLTN7qzTDNgo2",
+            "kode_kelas": "7A2025",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "73e67289-f37d-48b9-970c-670f143a8dd4",
+            "nama": "ENDAH PRIYATI NING TYAS, S.Pd.",
+            "nip": "0000000016",
+            "id_akun": "O9B8LEBK3oRgSkzwAoZ8AvJQTSD2",
+            "kode_kelas": "8A2025",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "76a94274-b952-4ab1-b124-b4056c2333c3",
+            "nama": "AHMAD SYAFIQUL UMAM, S.IP",
+            "nip": "0000000004",
+            "id_akun": "fijubwKnjRURg4Ng4lh8TBUJWKw2",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "L",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "78adecc3-7885-43d1-aa1d-2ecb94fc24ff",
+            "nama": "HUDA ALI MUTTAQIN, S.Pd",
+            "nip": "0000000022",
+            "id_akun": "97KnvXT1qvdKArbOYSznGBPq0pd2",
+            "kode_kelas": "7B2025",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "L",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "7c28f478-7277-4688-a520-a0130b7eef63",
+            "nama": "Dra. Hj. AMIROTUL MU'MINAH, M.Pd",
+            "nip": "0000000008",
+            "id_akun": "kfv1bAJWY0a8ZrCTfH8QjunprY63",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "806b0bef-8933-44b8-b11a-5cae3d7cc3eb",
+            "nama": "SILVIA WANDA AGUSTIN, S.Pd",
+            "nip": "0000000017",
+            "id_akun": "dY5tOLjKVXYcRMpn6PuPq5pWDol1",
+            "kode_kelas": "8B2025",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "8f61ef3c-ec9f-414f-a667-ac2e8320d0dc",
+            "nama": "RUBIA TRI WAHYUNINGSIH, S.Sos",
+            "nip": "0000000034",
+            "id_akun": "xl6Z84hUMeMKbGvosrOZWljmjgh2",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "90c09f58-5eec-4838-9947-d11426dde7e6",
+            "nama": "AGUS AINUL YAQIN, M.Pd",
+            "nip": "0000000030",
+            "id_akun": "XmzusI5W7YShhHfRxNGvrdL62Tr1",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "L",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "94a4410a-852a-438f-ba77-75270960e756",
+            "nama": "M. NUR ROSYID, S.Hum",
+            "nip": "0000000019",
+            "id_akun": "Cq0lqiloX5Sa24cmy4tW6s6dMMn1",
+            "kode_kelas": "8D2025",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "L",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "95b8961a-f1ad-4fba-8fcb-066f7b58672b",
+            "nama": "FAIDAH ROFI'AH, S.Sos",
+            "nip": "0000000015",
+            "id_akun": "IgvC0ElgCYRvR0zoomrf3LuoqGJ3",
+            "kode_kelas": "9B2025",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "a3be1b99-881b-4df4-ae60-5947ee5682dc",
+            "nama": "Dra. PAINI",
+            "nip": "0000000009",
+            "id_akun": "TsV4fk5Epbc8qIMOdGNmT0rEucg1",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "ab0167a8-155e-4817-a800-4318ebd9220d",
+            "nama": "LAILATUL MAHBUBAH S.Ag",
+            "nip": "0000000010",
+            "id_akun": "Wlx3Iqes4qRCeeiTPS1wIh4kHD03",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "acbd40ee-5ee5-42d3-baae-4bf14bc9b920",
+            "nama": "ELIN MURTININGRUM, S.Pd.",
+            "nip": "0000000025",
+            "id_akun": "iobgpRZXX2dIoqP7O6GmFcJUtey1",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "b1374563-12bf-4d28-adb4-ed813750b5e9",
+            "nama": "SRI AGUSTINI, S.Pd.",
+            "nip": "0000000012",
+            "id_akun": "RyV48bxZ6CQcb28zcAtthzZZ0Ez2",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "c9425697-ffe8-480f-87bc-6718de0c2cfd",
+            "nama": "RIFA'I, S.Pd.",
+            "nip": "0000000024",
+            "id_akun": "g60IcMiWckMGJDdhtFFWeC0rYOz1",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "L",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "c953a160-d981-43ce-8795-5c4cd0c89efe",
+            "nama": "Ir. MIFTACH JULIANTO",
+            "nip": "0000000028",
+            "id_akun": "FRs8sZ9Z5aSlOrPwkkCilhUL8ef2",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "L",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "e501e186-8a30-41d2-9e8d-e22b12cd28ca",
+            "nama": "M. KIFAH ELHIJRAH, Lc",
+            "nip": "0000000033",
+            "id_akun": "SXeh9YHputQHE1qIlRE6Os6AkYt1",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "L",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+            "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+            "nip": "0000000014",
+            "id_akun": "ERVo8mARjvS8swvSLtuozSvX0mq1",
+            "kode_kelas": "9A2025",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "efc02943-026b-4e36-a800-d2bbc968a170",
+            "nama": "Ir. H. KHUSNADI",
+            "nip": "0000000026",
+            "id_akun": "aDVhp1az6GdXK68yk7fq6gL5IxL2",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "L",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "f01f8d34-77fc-41c3-b7ed-be9d6d5d603d",
+            "nama": "M. HUSNUL FUADI, S.Pd",
+            "nip": "0000000007",
+            "id_akun": "OKIKu7zBmGavKPIHmtDSw48SBBo2",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "L",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "f1d67969-7faa-439f-a5b7-a9b880a75d01",
+            "nama": "MUHAMMAD KHOIRUDDIN, S.Sos, M.Pd",
+            "nip": "0000000031",
+            "id_akun": "vZvtEEgTihT4HxsHPTSD6o9A08g2",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "L",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "f6c078fc-fe9f-4dfb-806c-690ad8b40e53",
+            "nama": "SUGENG PRATIKNO S.Pd",
+            "nip": "0000000001",
+            "id_akun": "2gkXrhU7T3hCerj0T68Hy8Wv2gb2",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "Sidoarjo",
+            "tanggal_lahir": "1967-09-03T17:00:00.000Z",
+            "jenis_kelamin": "L",
+            "alamat": "Kloposepuluh RT 09 RW 02 Sukodono - Sidoarjo",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "f714ad7d-b3be-493c-858d-0392a98b6ef3",
+            "nama": "LILIS EKOWATI, SE",
+            "nip": "0000000013",
+            "id_akun": "BI1ZkqHyPgdTDxBzjC3Fy5AO8U92",
+            "kode_kelas": "0Z2000",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "f915f9da-6f49-431c-b47c-98c2b3208723",
+            "nama": "LUSI AFRITRIANITA AGTHA ISNANDAR, S.Pd.Gr",
+            "nip": "0000000018",
+            "id_akun": "IfbVFkBrxNgKSvKUQlKpQAYLJkx2",
+            "kode_kelas": "8C2025",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        },
+        {
+            "id_guru": "fb9a3ed4-1c73-4451-9093-9783012ae5f3",
+            "nama": "NABILA AULIYA MAULIDAH, S.Pd",
+            "nip": "0000000032",
+            "id_akun": "f73rmIPKKdcVob74Apalg6mBuHy2",
+            "kode_kelas": "7D2025",
+            "tempat_lahir": "-",
+            "tanggal_lahir": "1999-12-31T17:00:00.000Z",
+            "jenis_kelamin": "P",
+            "alamat": "-",
+            "no_telp": "0812-3456-7890",
+            "foto": "IMG-220257.jpg"
+        }
+    ]
+}
+
+GET
+https://ianono.my.id/guru/count
+
+Return :
+{
+    "success": true,
+    "total_guru": 34
+}
+
+POST
+https://ianono.my.id/guru/add
+
+Body :
+{
+    "nama": "RUBIA TRI WAHYUNINGSIH, S.Sos",
+    "nip": "0000000034",
+    "id_akun": "xl6Z84hUMeMKbGvosrOZWljmjgh2",
+    "kode_kelas": "0Z2000",
+    "tempat_lahir": "-",
+    "tanggal_lahir": "2000-01-01",
+    "jenis_kelamin": "P",
+    "alamat": "-",
+    "no_telp": "0812-3456-7890",
+    "foto": "IMG-220257.jpg",
+    "jabatan": ["J001"],
+    "mapel": ["C006"]
+}
+
+Return :
+{
+    "success": false,
+    "message": "Guru dengan NIP tersebut sudah ada"
+}

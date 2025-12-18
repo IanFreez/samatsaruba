@@ -1,0 +1,205 @@
+GET
+https://ianono.my.id/acc
+
+Param: 
+page
+
+Header : Bearer token
+
+Ex: https://ianono.my.id/acc/?page=1
+
+Return :
+{
+    "success": true,
+    "data": [
+        {
+            "id_akun": "XmzusI5W7YShhHfRxNGvrdL62Tr1",
+            "email": "agusainul@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "D2gODCL9NJUNRgW2BzMAhbUVsD52",
+            "email": "ajiiyan2@gmail.com",
+            "roles": "admin"
+        },
+        {
+            "id_akun": "kfv1bAJWY0a8ZrCTfH8QjunprY63",
+            "email": "amirotulm@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "ggnVMdoNnfUf7wc7D54QkuxF60J2",
+            "email": "arifabdurachman@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "iobgpRZXX2dIoqP7O6GmFcJUtey1",
+            "email": "elinmurtiningrum@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "O9B8LEBK3oRgSkzwAoZ8AvJQTSD2",
+            "email": "endahpriyati@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "IgvC0ElgCYRvR0zoomrf3LuoqGJ3",
+            "email": "faidahrofiah@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "ERVo8mARjvS8swvSLtuozSvX0mq1",
+            "email": "fitaafifatur@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "9bY3TAL3wpcO8IP0guJnBej4sXI3",
+            "email": "hanikfarichah@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "97KnvXT1qvdKArbOYSznGBPq0pd2",
+            "email": "hudaalim@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "OKIKu7zBmGavKPIHmtDSw48SBBo2",
+            "email": "husnulfaudi@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "abyellwVW1XZTiKa5uqzd5BakYw2",
+            "email": "khoiruriski2354@gmail.com",
+            "roles": "admin"
+        },
+        {
+            "id_akun": "aDVhp1az6GdXK68yk7fq6gL5IxL2",
+            "email": "khusnadi@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "SXeh9YHputQHE1qIlRE6Os6AkYt1",
+            "email": "kifahelhijrah@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "qhoKqCJhpFfVY0H46k7NL4CEVdx2",
+            "email": "lailatulhidayati@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "Wlx3Iqes4qRCeeiTPS1wIh4kHD03",
+            "email": "lailatulm@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "BI1ZkqHyPgdTDxBzjC3Fy5AO8U92",
+            "email": "lilisekowati@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "IfbVFkBrxNgKSvKUQlKpQAYLJkx2",
+            "email": "lusiafitrianita@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "FRs8sZ9Z5aSlOrPwkkCilhUL8ef2",
+            "email": "miftachjulianto@samatsaruba.sch.id",
+            "roles": "guru"
+        },
+        {
+            "id_akun": "vZvtEEgTihT4HxsHPTSD6o9A08g2",
+            "email": "mkhouiruddin@samatsaruba.sch.id",
+            "roles": "guru"
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "pageSize": 20,
+        "total": 40,
+        "totalPages": 2
+    }
+}
+
+GET
+https://ianono.my.id/acc/role
+
+Header : Bearer token
+
+Return :
+{
+    "success": true,
+    "data": "guru"
+}
+
+POST
+https://ianono.my.id/acc/create-account
+
+Header : Bearer token
+
+Body :
+{
+  "email": "testdelete2@samatsaruba.sch.id",
+  "password": "samatsaruba1234",
+  "roles": "guru"
+}
+
+Return :
+{
+    "uid": "4VuGfzLm7mgzvGP1EvuFIFKjih12",
+    "email": "testdelete3@samatsaruba.sch.id",
+    "roles": "guru"
+}
+
+PUT
+https://ianono.my.id/acc/reset-pass
+
+Header : Bearer token
+
+Body :
+{
+  "uid": "4VuGfzLm7mgzvGP1EvuFIFKjih12",
+  "newPassword": "samatsaruba1234"
+}
+
+Return :
+{
+    "message": "Password updated"
+}
+
+PUT
+https://ianono.my.id/acc/changerole
+
+Header : Bearer token
+
+Body :
+{
+  "uid": "4VuGfzLm7mgzvGP1EvuFIFKjih12",
+  "roles": "admin"
+}
+
+Return :
+{
+    "message": "Roles updated",
+    "user": {
+        "id_akun": "4VuGfzLm7mgzvGP1EvuFIFKjih12",
+        "email": "testdelete3@samatsaruba.sch.id",
+        "roles": "admin"
+    }
+}
+
+DELETE
+https://ianono.my.id/acc/delete-account
+
+Header : Bearer token
+
+Body :
+{
+  "uid": "4VuGfzLm7mgzvGP1EvuFIFKjih12"
+}
+
+Return :
+{
+    "success": true,
+    "message": "Account deleted"
+}

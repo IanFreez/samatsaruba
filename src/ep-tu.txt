@@ -1,0 +1,16 @@
+POST
+https://ianono.my.id/tu/add
+
+Body :
+
+{
+  "nama": "M. HUSNUL FUADI, S.Pd",
+  "nip": "1000000001",
+  "id_akun": "gdyy0QcCpUOT7pQ1l16Y1mxhBbL2"
+}
+
+Return :
+{
+    "success": false,
+    "message": "id_akun sudah terdaftar sebagai TU"
+}

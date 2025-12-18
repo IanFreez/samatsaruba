@@ -1,0 +1,905 @@
+GET
+https://ianono.my.id/jadwal/kelas/
+
+Param :
+kode_kelas -> taruh setelah kelas
+
+Ex : 
+https://ianono.my.id/jadwal/kelas/7A2025
+
+Return :
+[
+    {
+        "id_jadwal": 1,
+        "hari": "Senin",
+        "mulai": "06:45:00",
+        "selesai": "07:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": null,
+        "nama": null,
+        "kode_mapel": "Z000",
+        "nama_mapel": "None"
+    },
+    {
+        "id_jadwal": 2,
+        "hari": "Senin",
+        "mulai": "07:25:00",
+        "selesai": "08:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "f1d67969-7faa-439f-a5b7-a9b880a75d01",
+        "nama": "MUHAMMAD KHOIRUDDIN, S.Sos, M.Pd",
+        "kode_mapel": "A001",
+        "nama_mapel": "Fiqih"
+    },
+    {
+        "id_jadwal": 3,
+        "hari": "Senin",
+        "mulai": "08:05:00",
+        "selesai": "08:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "7c28f478-7277-4688-a520-a0130b7eef63",
+        "nama": "Dra. Hj. AMIROTUL MU'MINAH, M.Pd",
+        "kode_mapel": "A001",
+        "nama_mapel": "Fiqih"
+    },
+    {
+        "id_jadwal": 4,
+        "hari": "Senin",
+        "mulai": "08:45:00",
+        "selesai": "09:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": null,
+        "nama": null,
+        "kode_mapel": "Z000",
+        "nama_mapel": "None"
+    },
+    {
+        "id_jadwal": 5,
+        "hari": "Senin",
+        "mulai": "09:25:00",
+        "selesai": "10:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "76a94274-b952-4ab1-b124-b4056c2333c3",
+        "nama": "AHMAD SYAFIQUL UMAM, S.IP",
+        "kode_mapel": "A001",
+        "nama_mapel": "Fiqih"
+    },
+    {
+        "id_jadwal": 6,
+        "hari": "Senin",
+        "mulai": "10:05:00",
+        "selesai": "10:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "e501e186-8a30-41d2-9e8d-e22b12cd28ca",
+        "nama": "M. KIFAH ELHIJRAH, Lc",
+        "kode_mapel": "A002",
+        "nama_mapel": "Bahasa Arab"
+    },
+    {
+        "id_jadwal": 7,
+        "hari": "Senin",
+        "mulai": "10:45:00",
+        "selesai": "11:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "ab0167a8-155e-4817-a800-4318ebd9220d",
+        "nama": "LAILATUL MAHBUBAH S.Ag",
+        "kode_mapel": "A002",
+        "nama_mapel": "Bahasa Arab"
+    },
+    {
+        "id_jadwal": 8,
+        "hari": "Senin",
+        "mulai": "11:25:00",
+        "selesai": "12:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "11e9983f-616c-4a46-98b5-5f8d9bb8404b",
+        "nama": "MOCH. ARIF ABDURACHMAN, S.Hum",
+        "kode_mapel": "A002",
+        "nama_mapel": "Bahasa Arab"
+    },
+    {
+        "id_jadwal": 9,
+        "hari": "Senin",
+        "mulai": "12:05:00",
+        "selesai": "12:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": null,
+        "nama": null,
+        "kode_mapel": "Z000",
+        "nama_mapel": "None"
+    },
+    {
+        "id_jadwal": 10,
+        "hari": "Senin",
+        "mulai": "12:45:00",
+        "selesai": "13:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "90c09f58-5eec-4838-9947-d11426dde7e6",
+        "nama": "AGUS AINUL YAQIN, M.Pd",
+        "kode_mapel": "A003",
+        "nama_mapel": "BTQ"
+    },
+    {
+        "id_jadwal": 11,
+        "hari": "Senin",
+        "mulai": "13:25:00",
+        "selesai": "14:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "78adecc3-7885-43d1-aa1d-2ecb94fc24ff",
+        "nama": "HUDA ALI MUTTAQIN, S.Pd",
+        "kode_mapel": "A003",
+        "nama_mapel": "BTQ"
+    },
+    {
+        "id_jadwal": 12,
+        "hari": "Senin",
+        "mulai": "14:05:00",
+        "selesai": "14:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "94a4410a-852a-438f-ba77-75270960e756",
+        "nama": "M. NUR ROSYID, S.Hum",
+        "kode_mapel": "A003",
+        "nama_mapel": "BTQ"
+    },
+    {
+        "id_jadwal": 13,
+        "hari": "Selasa",
+        "mulai": "06:45:00",
+        "selesai": "07:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "95b8961a-f1ad-4fba-8fcb-066f7b58672b",
+        "nama": "FAIDAH ROFI'AH, S.Sos",
+        "kode_mapel": "A003",
+        "nama_mapel": "BTQ"
+    },
+    {
+        "id_jadwal": 14,
+        "hari": "Selasa",
+        "mulai": "07:25:00",
+        "selesai": "08:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "11cdbb9c-f262-4791-8851-dfd0f79e7cd3",
+        "nama": "HANIK FARICHAH, S.Pd.",
+        "kode_mapel": "A003",
+        "nama_mapel": "BTQ"
+    },
+    {
+        "id_jadwal": 15,
+        "hari": "Selasa",
+        "mulai": "08:05:00",
+        "selesai": "08:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "ab0167a8-155e-4817-a800-4318ebd9220d",
+        "nama": "LAILATUL MAHBUBAH S.Ag",
+        "kode_mapel": "A003",
+        "nama_mapel": "BTQ"
+    },
+    {
+        "id_jadwal": 16,
+        "hari": "Selasa",
+        "mulai": "08:45:00",
+        "selesai": "09:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": null,
+        "nama": null,
+        "kode_mapel": "Z000",
+        "nama_mapel": "None"
+    },
+    {
+        "id_jadwal": 17,
+        "hari": "Selasa",
+        "mulai": "09:25:00",
+        "selesai": "10:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "94a4410a-852a-438f-ba77-75270960e756",
+        "nama": "M. NUR ROSYID, S.Hum",
+        "kode_mapel": "A004",
+        "nama_mapel": "SKI"
+    },
+    {
+        "id_jadwal": 18,
+        "hari": "Selasa",
+        "mulai": "10:05:00",
+        "selesai": "10:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "efc02943-026b-4e36-a800-d2bbc968a170",
+        "nama": "Ir. H. KHUSNADI",
+        "kode_mapel": "A005",
+        "nama_mapel": "Aqidah Akhlak"
+    },
+    {
+        "id_jadwal": 19,
+        "hari": "Selasa",
+        "mulai": "10:45:00",
+        "selesai": "11:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "94a4410a-852a-438f-ba77-75270960e756",
+        "nama": "M. NUR ROSYID, S.Hum",
+        "kode_mapel": "A005",
+        "nama_mapel": "Aqidah Akhlak"
+    },
+    {
+        "id_jadwal": 20,
+        "hari": "Selasa",
+        "mulai": "11:25:00",
+        "selesai": "12:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "f01f8d34-77fc-41c3-b7ed-be9d6d5d603d",
+        "nama": "M. HUSNUL FUADI, S.Pd",
+        "kode_mapel": "A005",
+        "nama_mapel": "Aqidah Akhlak"
+    },
+    {
+        "id_jadwal": 21,
+        "hari": "Selasa",
+        "mulai": "12:05:00",
+        "selesai": "12:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": null,
+        "nama": null,
+        "kode_mapel": "Z000",
+        "nama_mapel": "None"
+    },
+    {
+        "id_jadwal": 22,
+        "hari": "Selasa",
+        "mulai": "12:45:00",
+        "selesai": "13:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "f1d67969-7faa-439f-a5b7-a9b880a75d01",
+        "nama": "MUHAMMAD KHOIRUDDIN, S.Sos, M.Pd",
+        "kode_mapel": "A006",
+        "nama_mapel": "Aswaja"
+    },
+    {
+        "id_jadwal": 23,
+        "hari": "Selasa",
+        "mulai": "13:25:00",
+        "selesai": "14:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "90c09f58-5eec-4838-9947-d11426dde7e6",
+        "nama": "AGUS AINUL YAQIN, M.Pd",
+        "kode_mapel": "A006",
+        "nama_mapel": "Aswaja"
+    },
+    {
+        "id_jadwal": 24,
+        "hari": "Selasa",
+        "mulai": "14:05:00",
+        "selesai": "14:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "94a4410a-852a-438f-ba77-75270960e756",
+        "nama": "M. NUR ROSYID, S.Hum",
+        "kode_mapel": "A006",
+        "nama_mapel": "Aswaja"
+    },
+    {
+        "id_jadwal": 25,
+        "hari": "Rabu",
+        "mulai": "06:45:00",
+        "selesai": "07:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "f01f8d34-77fc-41c3-b7ed-be9d6d5d603d",
+        "nama": "M. HUSNUL FUADI, S.Pd",
+        "kode_mapel": "A006",
+        "nama_mapel": "Aswaja"
+    },
+    {
+        "id_jadwal": 26,
+        "hari": "Rabu",
+        "mulai": "07:25:00",
+        "selesai": "08:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "90c09f58-5eec-4838-9947-d11426dde7e6",
+        "nama": "AGUS AINUL YAQIN, M.Pd",
+        "kode_mapel": "A007",
+        "nama_mapel": "Al-Quran Hadis"
+    },
+    {
+        "id_jadwal": 27,
+        "hari": "Rabu",
+        "mulai": "08:05:00",
+        "selesai": "08:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "78adecc3-7885-43d1-aa1d-2ecb94fc24ff",
+        "nama": "HUDA ALI MUTTAQIN, S.Pd",
+        "kode_mapel": "B001",
+        "nama_mapel": "Matematika"
+    },
+    {
+        "id_jadwal": 28,
+        "hari": "Rabu",
+        "mulai": "08:45:00",
+        "selesai": "09:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": null,
+        "nama": null,
+        "kode_mapel": "Z000",
+        "nama_mapel": "None"
+    },
+    {
+        "id_jadwal": 29,
+        "hari": "Rabu",
+        "mulai": "09:25:00",
+        "selesai": "10:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "b1374563-12bf-4d28-adb4-ed813750b5e9",
+        "nama": "SRI AGUSTINI, S.Pd.",
+        "kode_mapel": "B001",
+        "nama_mapel": "Matematika"
+    },
+    {
+        "id_jadwal": 30,
+        "hari": "Rabu",
+        "mulai": "10:05:00",
+        "selesai": "10:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "a3be1b99-881b-4df4-ae60-5947ee5682dc",
+        "nama": "Dra. PAINI",
+        "kode_mapel": "B001",
+        "nama_mapel": "Matematika"
+    },
+    {
+        "id_jadwal": 31,
+        "hari": "Rabu",
+        "mulai": "10:45:00",
+        "selesai": "11:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "c9425697-ffe8-480f-87bc-6718de0c2cfd",
+        "nama": "RIFA'I, S.Pd.",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 32,
+        "hari": "Rabu",
+        "mulai": "11:25:00",
+        "selesai": "12:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "f915f9da-6f49-431c-b47c-98c2b3208723",
+        "nama": "LUSI AFRITRIANITA AGTHA ISNANDAR, S.Pd.Gr",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 33,
+        "hari": "Rabu",
+        "mulai": "12:05:00",
+        "selesai": "12:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": null,
+        "nama": null,
+        "kode_mapel": "Z000",
+        "nama_mapel": "None"
+    },
+    {
+        "id_jadwal": 34,
+        "hari": "Rabu",
+        "mulai": "12:45:00",
+        "selesai": "13:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "806b0bef-8933-44b8-b11a-5cae3d7cc3eb",
+        "nama": "SILVIA WANDA AGUSTIN, S.Pd",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 35,
+        "hari": "Rabu",
+        "mulai": "13:25:00",
+        "selesai": "14:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 36,
+        "hari": "Rabu",
+        "mulai": "14:05:00",
+        "selesai": "14:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "acbd40ee-5ee5-42d3-baae-4bf14bc9b920",
+        "nama": "ELIN MURTININGRUM, S.Pd.",
+        "kode_mapel": "B003",
+        "nama_mapel": "PKN"
+    },
+    {
+        "id_jadwal": 37,
+        "hari": "Kamis",
+        "mulai": "06:45:00",
+        "selesai": "07:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "73e67289-f37d-48b9-970c-670f143a8dd4",
+        "nama": "ENDAH PRIYATI NING TYAS, S.Pd.",
+        "kode_mapel": "B003",
+        "nama_mapel": "PKN"
+    },
+    {
+        "id_jadwal": 38,
+        "hari": "Kamis",
+        "mulai": "07:25:00",
+        "selesai": "08:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "fb9a3ed4-1c73-4451-9093-9783012ae5f3",
+        "nama": "NABILA AULIYA MAULIDAH, S.Pd",
+        "kode_mapel": "B004",
+        "nama_mapel": "IPS"
+    },
+    {
+        "id_jadwal": 39,
+        "hari": "Kamis",
+        "mulai": "08:05:00",
+        "selesai": "08:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "3eead816-3ce7-4212-9e64-b0fd4fed3aa8",
+        "nama": "YUNITA SAFITRI, S.Pd.Gr",
+        "kode_mapel": "B004",
+        "nama_mapel": "IPS"
+    },
+    {
+        "id_jadwal": 40,
+        "hari": "Kamis",
+        "mulai": "08:45:00",
+        "selesai": "09:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": null,
+        "nama": null,
+        "kode_mapel": "Z000",
+        "nama_mapel": "None"
+    },
+    {
+        "id_jadwal": 41,
+        "hari": "Kamis",
+        "mulai": "09:25:00",
+        "selesai": "10:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "e501e186-8a30-41d2-9e8d-e22b12cd28ca",
+        "nama": "M. KIFAH ELHIJRAH, Lc",
+        "kode_mapel": "B005",
+        "nama_mapel": "Bahasa Inggris"
+    },
+    {
+        "id_jadwal": 42,
+        "hari": "Kamis",
+        "mulai": "10:05:00",
+        "selesai": "10:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "5c4e58b3-a1cb-4535-ab8b-7e06f35b4b3d",
+        "nama": "SYAFRIDA MASRIFAH, S.Pd",
+        "kode_mapel": "B005",
+        "nama_mapel": "Bahasa Inggris"
+    },
+    {
+        "id_jadwal": 43,
+        "hari": "Kamis",
+        "mulai": "10:45:00",
+        "selesai": "11:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "4f059055-2edd-4615-9101-d2444ea621db",
+        "nama": "NISWATUN CHASANAH, S.Pd",
+        "kode_mapel": "B006",
+        "nama_mapel": "Fisika"
+    },
+    {
+        "id_jadwal": 44,
+        "hari": "Kamis",
+        "mulai": "11:25:00",
+        "selesai": "12:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "c953a160-d981-43ce-8795-5c4cd0c89efe",
+        "nama": "Ir. MIFTACH JULIANTO",
+        "kode_mapel": "B006",
+        "nama_mapel": "Fisika"
+    },
+    {
+        "id_jadwal": 45,
+        "hari": "Kamis",
+        "mulai": "12:05:00",
+        "selesai": "12:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": null,
+        "nama": null,
+        "kode_mapel": "Z000",
+        "nama_mapel": "None"
+    },
+    {
+        "id_jadwal": 46,
+        "hari": "Kamis",
+        "mulai": "12:45:00",
+        "selesai": "13:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "407c1bc9-81a1-40a8-be8e-c66bbb0e7148",
+        "nama": "LAILATUL HIDAYATI, S.Pd",
+        "kode_mapel": "B006",
+        "nama_mapel": "Fisika"
+    },
+    {
+        "id_jadwal": 47,
+        "hari": "Kamis",
+        "mulai": "13:25:00",
+        "selesai": "14:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "78adecc3-7885-43d1-aa1d-2ecb94fc24ff",
+        "nama": "HUDA ALI MUTTAQIN, S.Pd",
+        "kode_mapel": "B006",
+        "nama_mapel": "Fisika"
+    },
+    {
+        "id_jadwal": 48,
+        "hari": "Kamis",
+        "mulai": "14:05:00",
+        "selesai": "14:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "4f059055-2edd-4615-9101-d2444ea621db",
+        "nama": "NISWATUN CHASANAH, S.Pd",
+        "kode_mapel": "B007",
+        "nama_mapel": "Kimia"
+    },
+    {
+        "id_jadwal": 49,
+        "hari": "Jumat",
+        "mulai": "06:45:00",
+        "selesai": "07:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "c953a160-d981-43ce-8795-5c4cd0c89efe",
+        "nama": "Ir. MIFTACH JULIANTO",
+        "kode_mapel": "B007",
+        "nama_mapel": "Kimia"
+    },
+    {
+        "id_jadwal": 50,
+        "hari": "Jumat",
+        "mulai": "07:25:00",
+        "selesai": "08:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "407c1bc9-81a1-40a8-be8e-c66bbb0e7148",
+        "nama": "LAILATUL HIDAYATI, S.Pd",
+        "kode_mapel": "B007",
+        "nama_mapel": "Kimia"
+    },
+    {
+        "id_jadwal": 51,
+        "hari": "Jumat",
+        "mulai": "08:05:00",
+        "selesai": "08:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "78adecc3-7885-43d1-aa1d-2ecb94fc24ff",
+        "nama": "HUDA ALI MUTTAQIN, S.Pd",
+        "kode_mapel": "B007",
+        "nama_mapel": "Kimia"
+    },
+    {
+        "id_jadwal": 52,
+        "hari": "Jumat",
+        "mulai": "08:45:00",
+        "selesai": "09:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": null,
+        "nama": null,
+        "kode_mapel": "Z000",
+        "nama_mapel": "None"
+    },
+    {
+        "id_jadwal": 53,
+        "hari": "Jumat",
+        "mulai": "09:25:00",
+        "selesai": "10:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "4f059055-2edd-4615-9101-d2444ea621db",
+        "nama": "NISWATUN CHASANAH, S.Pd",
+        "kode_mapel": "B008",
+        "nama_mapel": "Biologi"
+    },
+    {
+        "id_jadwal": 54,
+        "hari": "Jumat",
+        "mulai": "10:05:00",
+        "selesai": "10:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "407c1bc9-81a1-40a8-be8e-c66bbb0e7148",
+        "nama": "LAILATUL HIDAYATI, S.Pd",
+        "kode_mapel": "B008",
+        "nama_mapel": "Biologi"
+    },
+    {
+        "id_jadwal": 55,
+        "hari": "Jumat",
+        "mulai": "10:45:00",
+        "selesai": "11:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "f01f8d34-77fc-41c3-b7ed-be9d6d5d603d",
+        "nama": "M. HUSNUL FUADI, S.Pd",
+        "kode_mapel": "C001",
+        "nama_mapel": "PJOK"
+    },
+    {
+        "id_jadwal": 56,
+        "hari": "Jumat",
+        "mulai": "11:25:00",
+        "selesai": "12:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "39d98893-7372-47a2-b1db-fbd07a8ffdeb",
+        "nama": "SRI HARTINI, S. Pd",
+        "kode_mapel": "C001",
+        "nama_mapel": "PJOK"
+    },
+    {
+        "id_jadwal": 57,
+        "hari": "Jumat",
+        "mulai": "12:05:00",
+        "selesai": "12:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": null,
+        "nama": null,
+        "kode_mapel": "Z000",
+        "nama_mapel": "None"
+    },
+    {
+        "id_jadwal": 58,
+        "hari": "Jumat",
+        "mulai": "12:45:00",
+        "selesai": "13:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "11cdbb9c-f262-4791-8851-dfd0f79e7cd3",
+        "nama": "HANIK FARICHAH, S.Pd.",
+        "kode_mapel": "C002",
+        "nama_mapel": "Prakarya"
+    },
+    {
+        "id_jadwal": 59,
+        "hari": "Sabtu",
+        "mulai": "06:45:00",
+        "selesai": "07:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "11cdbb9c-f262-4791-8851-dfd0f79e7cd3",
+        "nama": "HANIK FARICHAH, S.Pd.",
+        "kode_mapel": "C003",
+        "nama_mapel": "Bahasa Jawa"
+    },
+    {
+        "id_jadwal": 60,
+        "hari": "Sabtu",
+        "mulai": "07:25:00",
+        "selesai": "08:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "3eead816-3ce7-4212-9e64-b0fd4fed3aa8",
+        "nama": "YUNITA SAFITRI, S.Pd.Gr",
+        "kode_mapel": "C004",
+        "nama_mapel": "BK"
+    },
+    {
+        "id_jadwal": 61,
+        "hari": "Sabtu",
+        "mulai": "08:05:00",
+        "selesai": "08:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "47c405fd-9036-402d-999f-1f8169f74fb8",
+        "nama": "ZAINUL ARIFIN, S.Pd",
+        "kode_mapel": "C005",
+        "nama_mapel": "Seni Budaya"
+    },
+    {
+        "id_jadwal": 62,
+        "hari": "Sabtu",
+        "mulai": "08:45:00",
+        "selesai": "09:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": null,
+        "nama": null,
+        "kode_mapel": "Z000",
+        "nama_mapel": "None"
+    },
+    {
+        "id_jadwal": 63,
+        "hari": "Sabtu",
+        "mulai": "09:25:00",
+        "selesai": "10:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "95b8961a-f1ad-4fba-8fcb-066f7b58672b",
+        "nama": "FAIDAH ROFI'AH, S.Sos",
+        "kode_mapel": "C005",
+        "nama_mapel": "Seni Budaya"
+    },
+    {
+        "id_jadwal": 64,
+        "hari": "Sabtu",
+        "mulai": "10:05:00",
+        "selesai": "10:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "8f61ef3c-ec9f-414f-a667-ac2e8320d0dc",
+        "nama": "RUBIA TRI WAHYUNINGSIH, S.Sos",
+        "kode_mapel": "C006",
+        "nama_mapel": "Informatika"
+    },
+    {
+        "id_jadwal": 65,
+        "hari": "Sabtu",
+        "mulai": "10:45:00",
+        "selesai": "11:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "47c405fd-9036-402d-999f-1f8169f74fb8",
+        "nama": "ZAINUL ARIFIN, S.Pd",
+        "kode_mapel": "C006",
+        "nama_mapel": "Informatika"
+    },
+    {
+        "id_jadwal": 66,
+        "hari": "Sabtu",
+        "mulai": "11:25:00",
+        "selesai": "12:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": null,
+        "nama": null,
+        "kode_mapel": "Z000",
+        "nama_mapel": "None"
+    },
+    {
+        "id_jadwal": 67,
+        "hari": "Sabtu",
+        "mulai": "12:05:00",
+        "selesai": "12:45:00",
+        "kode_kelas": "7A2025",
+        "id_guru": null,
+        "nama": null,
+        "kode_mapel": "Z000",
+        "nama_mapel": "None"
+    },
+    {
+        "id_jadwal": 68,
+        "hari": "Sabtu",
+        "mulai": "12:45:00",
+        "selesai": "13:25:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "f1d67969-7faa-439f-a5b7-a9b880a75d01",
+        "nama": "MUHAMMAD KHOIRUDDIN, S.Sos, M.Pd",
+        "kode_mapel": "A001",
+        "nama_mapel": "Fiqih"
+    }
+]
+
+GET
+https://ianono.my.id/jadwal/guru/
+
+Param :
+id_guru -> taruh setelah guru
+
+Ex :
+https://ianono.my.id/jadwal/guru/e64511c9-7a24-41ed-a7f5-88b698726a96
+
+Return :
+[
+    {
+        "id_jadwal": 756,
+        "hari": "Senin",
+        "mulai": "11:25:00",
+        "selesai": "12:05:00",
+        "kode_kelas": "9C2025",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 691,
+        "hari": "Senin",
+        "mulai": "13:25:00",
+        "selesai": "14:05:00",
+        "kode_kelas": "9B2025",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 625,
+        "hari": "Selasa",
+        "mulai": "06:45:00",
+        "selesai": "07:25:00",
+        "kode_kelas": "9A2025",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 559,
+        "hari": "Selasa",
+        "mulai": "08:05:00",
+        "selesai": "08:45:00",
+        "kode_kelas": "8E2025",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 494,
+        "hari": "Selasa",
+        "mulai": "10:05:00",
+        "selesai": "10:45:00",
+        "kode_kelas": "8D2025",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 428,
+        "hari": "Selasa",
+        "mulai": "11:25:00",
+        "selesai": "12:05:00",
+        "kode_kelas": "8C2025",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 363,
+        "hari": "Selasa",
+        "mulai": "13:25:00",
+        "selesai": "14:05:00",
+        "kode_kelas": "8B2025",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 297,
+        "hari": "Rabu",
+        "mulai": "06:45:00",
+        "selesai": "07:25:00",
+        "kode_kelas": "8A2025",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 231,
+        "hari": "Rabu",
+        "mulai": "08:05:00",
+        "selesai": "08:45:00",
+        "kode_kelas": "7D2025",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 166,
+        "hari": "Rabu",
+        "mulai": "10:05:00",
+        "selesai": "10:45:00",
+        "kode_kelas": "7C2025",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 100,
+        "hari": "Rabu",
+        "mulai": "11:25:00",
+        "selesai": "12:05:00",
+        "kode_kelas": "7B2025",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    },
+    {
+        "id_jadwal": 35,
+        "hari": "Rabu",
+        "mulai": "13:25:00",
+        "selesai": "14:05:00",
+        "kode_kelas": "7A2025",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+        "kode_mapel": "B002",
+        "nama_mapel": "Bahasa Indonesia"
+    }
+]

@@ -1,0 +1,69 @@
+GET
+https://ianono.my.id/jabatan
+
+Return :
+{
+    "success": true,
+    "data": [
+        {
+            "id_jabatan": "J001",
+            "nama_jabatan": "Guru"
+        },
+        {
+            "id_jabatan": "J002",
+            "nama_jabatan": "Kepala Madrasah"
+        },
+        {
+            "id_jabatan": "J003",
+            "nama_jabatan": "Waka Kurikulum"
+        },
+        {
+            "id_jabatan": "J004",
+            "nama_jabatan": "Waka Kesiswaan"
+        },
+        {
+            "id_jabatan": "J005",
+            "nama_jabatan": "Waka Bidang Humas"
+        },
+        {
+            "id_jabatan": "J006",
+            "nama_jabatan": "Kepala Tata Usaha"
+        },
+        {
+            "id_jabatan": "J007",
+            "nama_jabatan": "Kepala Keuangan"
+        },
+        {
+            "id_jabatan": "J008",
+            "nama_jabatan": "TU"
+        },
+        {
+            "id_jabatan": "J009",
+            "nama_jabatan": "Komite Madrasah"
+        },
+        {
+            "id_jabatan": "J010",
+            "nama_jabatan": "Kepala Koperasi"
+        },
+        {
+            "id_jabatan": "J011",
+            "nama_jabatan": "Kepala Tim Pengembang"
+        },
+        {
+            "id_jabatan": "J012",
+            "nama_jabatan": "Kepala UKS"
+        },
+        {
+            "id_jabatan": "J013",
+            "nama_jabatan": "Kepala Pustakaan"
+        },
+        {
+            "id_jabatan": "J014",
+            "nama_jabatan": "Pustakawan"
+        },
+        {
+            "id_jabatan": "J015",
+            "nama_jabatan": "Waka Bidang Sarpras"
+        }
+    ]
+}

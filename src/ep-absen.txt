@@ -1,0 +1,407 @@
+GET
+https://ianono.my.id/absen/siswa
+
+Param : 
+sdate           #Tanggal yang mau di cari
+kode_kelas
+kode_mapel
+
+Ex :
+https://ianono.my.id/absen/siswa?sdate=17-12-2025&kode_kelas=7D2025&kode_mapel=B008
+
+Return :
+{
+    "success": true,
+    "data": [
+        {
+            "no": 1,
+            "nis": 1021,
+            "nama": "Andi Santoso",
+            "kode_kelas": "7D2025",
+            "status": "Sakit",
+            "keterangan": "Demam"
+        },
+        {
+            "no": 2,
+            "nis": 1203,
+            "nama": "Aris Lestari",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 3,
+            "nis": 1136,
+            "nama": "Aris Lestari",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 4,
+            "nis": 1299,
+            "nama": "Aris Wijaya",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 5,
+            "nis": 1288,
+            "nama": "Ayu Lestari",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 6,
+            "nis": 1013,
+            "nama": "Ayu Saputra",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 7,
+            "nis": 1227,
+            "nama": "Bella Saputra",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 8,
+            "nis": 1233,
+            "nama": "Bella Susanto",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 9,
+            "nis": 1155,
+            "nama": "Bella Wijaya",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 10,
+            "nis": 1027,
+            "nama": "Budi Santoso",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 11,
+            "nis": 1334,
+            "nama": "Dewi Pratama",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 12,
+            "nis": 1327,
+            "nama": "Dimas Rahmawati",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 13,
+            "nis": 1209,
+            "nama": "Dimas Susanto",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 14,
+            "nis": 1169,
+            "nama": "Fajar Saputra",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 15,
+            "nis": 1253,
+            "nama": "Farhan Rahmawati",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 16,
+            "nis": 1230,
+            "nama": "Ilham Pratama",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 17,
+            "nis": 1276,
+            "nama": "Ilham Santoso",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 18,
+            "nis": 1267,
+            "nama": "Ilham Setiawan",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 19,
+            "nis": 1266,
+            "nama": "Indah Utami",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 20,
+            "nis": 1033,
+            "nama": "Lia Lestari",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 21,
+            "nis": 1220,
+            "nama": "Lia Lestari",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 22,
+            "nis": 1080,
+            "nama": "Lia Setiawan",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 23,
+            "nis": 1202,
+            "nama": "Nadia Saputra",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 24,
+            "nis": 1338,
+            "nama": "Nadia Wijaya",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 25,
+            "nis": 1319,
+            "nama": "Nina Utami",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 26,
+            "nis": 1035,
+            "nama": "Putri Utami",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 27,
+            "nis": 1386,
+            "nama": "Rafi Saputra",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 28,
+            "nis": 1344,
+            "nama": "Rafi Susanto",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 29,
+            "nis": 1265,
+            "nama": "Rafi Utami",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 30,
+            "nis": 1194,
+            "nama": "Rafi Wijaya",
+            "kode_kelas": "7D2025",
+            "status": "Sakit",
+            "keterangan": "Demam"
+        },
+        {
+            "no": 31,
+            "nis": 1291,
+            "nama": "Rizky Rahmawati",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 32,
+            "nis": 1162,
+            "nama": "Rizky Rahmawati",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 33,
+            "nis": 1077,
+            "nama": "Rizky Saputra",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        },
+        {
+            "no": 34,
+            "nis": 1313,
+            "nama": "Siti Wijaya",
+            "kode_kelas": "7D2025",
+            "status": "Hadir",
+            "keterangan": null
+        }
+    ]
+}
+
+GET
+https://ianono.my.id/absen/guru
+
+Param :
+id_guru
+start
+end
+
+Ex :
+https://ianono.my.id/absen/guru?id_guru=407c1bc9-81a1-40a8-be8e-c66bbb0e7148&start=13-12-2025&end=18-12-2025
+
+Return :
+{
+    "success": true,
+    "data": [
+        {
+            "tanggal": "2025-12-16T17:00:00.000Z",
+            "status": "Izin",
+            "waktu": "06:45:00",
+            "keterangan": "Menghadiri pelatihan guru di kabupaten"
+        },
+        {
+            "tanggal": "2025-12-17T17:00:00.000Z",
+            "status": "Hadir",
+            "waktu": "06:40:00",
+            "keterangan": null
+        }
+    ]
+}
+
+POST
+https://ianono.my.id/absen/siswa
+
+#kalau mau update sama, yang berubah nanti bakal keupdate
+
+Body :
+{
+  "tanggal": "2025-12-17",
+  "kode_kelas": "7D2025",
+  "kode_mapel": "B008",
+  "items": [
+    { "nis": 1021, "status": "Sakit", "keterangan": "Demam" },
+    { "nis": 1203, "status": "Hadir", "keterangan": "" },
+    { "nis": 1136, "status": "Hadir", "keterangan": "" },
+    { "nis": 1299, "status": "Hadir", "keterangan": "" },
+    { "nis": 1288, "status": "Hadir", "keterangan": "" },
+    { "nis": 1013, "status": "Hadir", "keterangan": "" },
+    { "nis": 1227, "status": "Hadir", "keterangan": "" },
+    { "nis": 1233, "status": "Hadir", "keterangan": "" },
+    { "nis": 1155, "status": "Hadir", "keterangan": "" },
+    { "nis": 1027, "status": "Hadir", "keterangan": "" },
+    { "nis": 1334, "status": "Hadir", "keterangan": "" },
+    { "nis": 1327, "status": "Hadir", "keterangan": "" },
+    { "nis": 1209, "status": "Hadir", "keterangan": "" },
+    { "nis": 1169, "status": "Hadir", "keterangan": "" },
+    { "nis": 1253, "status": "Hadir", "keterangan": "" },
+    { "nis": 1230, "status": "Hadir", "keterangan": "" },
+    { "nis": 1276, "status": "Hadir", "keterangan": "" },
+    { "nis": 1267, "status": "Hadir", "keterangan": "" },
+    { "nis": 1266, "status": "Hadir", "keterangan": "" },
+    { "nis": 1033, "status": "Hadir", "keterangan": "" },
+    { "nis": 1220, "status": "Hadir", "keterangan": "" },
+    { "nis": 1080, "status": "Hadir", "keterangan": "" },
+    { "nis": 1202, "status": "Hadir", "keterangan": "" },
+    { "nis": 1338, "status": "Hadir", "keterangan": "" },
+    { "nis": 1319, "status": "Hadir", "keterangan": "" },
+    { "nis": 1035, "status": "Hadir", "keterangan": "" },
+    { "nis": 1386, "status": "Hadir", "keterangan": "" },
+    { "nis": 1344, "status": "Hadir", "keterangan": "" },
+    { "nis": 1265, "status": "Hadir", "keterangan": "" },
+    { "nis": 1194, "status": "Sakit", "keterangan": "Demam" },
+    { "nis": 1291, "status": "Hadir", "keterangan": "" },
+    { "nis": 1162, "status": "Hadir", "keterangan": "" },
+    { "nis": 1077, "status": "Hadir", "keterangan": "" },
+    { "nis": 1313, "status": "Hadir", "keterangan": "" }
+  ]
+}
+
+Return :
+{
+    "success": true,
+    "message": "Absen tersimpan"
+}
+
+POST
+https://ianono.my.id/absen/guru
+
+Body :
+{
+  "id_guru": "407c1bc9-81a1-40a8-be8e-c66bbb0e7148",
+  "tanggal": "2025-12-17",
+  "status": "Izin",
+  "waktu": "06:45",
+  "lampiran": "izin-20251218-1.jpg",
+  "keterangan": "Menghadiri pelatihan guru di kabupaten"
+}
+
+Return :
+#Kalo udah ada
+{
+    "success": false,
+    "message": "Absen hari ini sudah terisi, tidak bisa diubah"
+}
+
+#Kalo belum
+{
+    "success": true,
+    "data": {
+        "id_absen_guru": 4,
+        "id_guru": "407c1bc9-81a1-40a8-be8e-c66bbb0e7148",
+        "tanggal": "2025-12-14T17:00:00.000Z",
+        "status": "Izin",
+        "waktu": "06:45:00",
+        "lampiran": "izin-20251218-1.jpg",
+        "keterangan": "Menghadiri pelatihan guru di kabupaten"
+    }
+}

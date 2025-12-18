@@ -1,0 +1,288 @@
+GET
+https://ianono.my.id/spp/specific
+
+Param :
+month    #1,2,3,4 etc
+year   #2023, 2024, etc
+nis      #Opsional
+page     #1, 2, etc
+
+Ex : 
+#Gapake nis
+https://ianono.my.id/spp/specific?month=11&year=2025&page=1
+
+#Pake nis
+https://ianono.my.id/spp/specific?month=11&year=2025&nis=1000&page=1
+
+Return :
+#Gapake nis
+{
+    "success": true,
+    "data": [
+        {
+            "id_spp": 353,
+            "nis": 1020,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Andi Lestari",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 2771,
+            "nis": 1165,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Andi Lestari",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 293,
+            "nis": 1016,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Andi Pratama",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 443,
+            "nis": 1029,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Andi Santoso",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 359,
+            "nis": 1021,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Andi Santoso",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 401,
+            "nis": 1024,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Andi Saputra",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 3353,
+            "nis": 1200,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Andi Saputra",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 3641,
+            "nis": 1216,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Andi Saputra",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 2801,
+            "nis": 1166,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Andi Setiawan",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 95,
+            "nis": 1003,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Andi Setiawan",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 227,
+            "nis": 1011,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Andi Susanto",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 2177,
+            "nis": 1130,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Andi Susanto",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 6443,
+            "nis": 1373,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Andi Susanto",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 983,
+            "nis": 1061,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Andi Wijaya",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 3383,
+            "nis": 1203,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Aris Lestari",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 2273,
+            "nis": 1136,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Aris Lestari",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 761,
+            "nis": 1048,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Aris Lestari",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 2555,
+            "nis": 1153,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Aris Lestari",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 6131,
+            "nis": 1355,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Aris Lestari",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        },
+        {
+            "id_spp": 6209,
+            "nis": 1360,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Aris Pratama",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "pageSize": 20,
+        "total": 400,
+        "totalPages": 20
+    }
+}
+
+#Pake nis
+{
+    "success": true,
+    "data": [
+        {
+            "id_spp": 29,
+            "nis": 1000,
+            "id_tu": "6d6f0b44-0eca-4dce-a188-8be30ae2353d",
+            "spp_month": "11",
+            "status_spp": "Paid",
+            "spp_year": 2025,
+            "nama_siswa": "Budi Saputra",
+            "nama_tu": "M. HUSNUL FUADI, S.Pd"
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "pageSize": 20,
+        "total": 1,
+        "totalPages": 1
+    }
+}
+
+GET
+https://ianono.my.id/spp/unpaid
+
+Param : 
+nis
+month
+year
+(Opsional semua)
+
+Ex : https://ianono.my.id/spp/unpaid?nis=1000&month=11&year=2025
+
+Return :
+{
+    "success": true,
+    "data": []
+}
+
+GET
+https://ianono.my.id/spp/count-unpaid
+
+Param : 
+nis
+month
+year
+(Opsional semua)
+
+Ex : https://ianono.my.id/spp/count-unpaid?nis=1000&month=11&year=2025
+
+Return :
+{
+    "success": true,
+    "data": {
+        "total_unpaid": 0
+    }
+}

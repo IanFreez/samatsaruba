@@ -1,0 +1,25 @@
+POST
+https://ianono.my.id/admin/add
+
+Body :
+{
+  "nama": "Khoiru Rizki Bani Adam",
+  "id_akun": "abyellwVW1XZTiKa5uqzd5BakYw2"
+}
+
+Return :
+{
+    "success": false,
+    "message": "id_akun sudah terdaftar sebagai admin"
+}
+
+GET
+https://ianono.my.id/admin/export/
+
+Param :
+nama_tabel -> taruh langsung setelah endpoint
+
+Ex :
+https://ianono.my.id/admin/export/akun
+
+Return : csv (Harusnya)

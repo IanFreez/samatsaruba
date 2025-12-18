@@ -1,0 +1,61 @@
+GET
+https://ianono.my.id/kelas
+
+Return :
+{
+    "success": true,
+    "data": [
+        {
+            "kode_kelas": "0Z2000",
+            "nama_kelas": "None"
+        },
+        {
+            "kode_kelas": "7A2025",
+            "nama_kelas": "VII A"
+        },
+        {
+            "kode_kelas": "7B2025",
+            "nama_kelas": "VII B"
+        },
+        {
+            "kode_kelas": "7C2025",
+            "nama_kelas": "VII C"
+        },
+        {
+            "kode_kelas": "7D2025",
+            "nama_kelas": "VII D"
+        },
+        {
+            "kode_kelas": "8A2025",
+            "nama_kelas": "VIII A"
+        },
+        {
+            "kode_kelas": "8B2025",
+            "nama_kelas": "VIII B"
+        },
+        {
+            "kode_kelas": "8C2025",
+            "nama_kelas": "VIII C"
+        },
+        {
+            "kode_kelas": "8D2025",
+            "nama_kelas": "VIII D"
+        },
+        {
+            "kode_kelas": "8E2025",
+            "nama_kelas": "VIII E"
+        },
+        {
+            "kode_kelas": "9A2025",
+            "nama_kelas": "IX A"
+        },
+        {
+            "kode_kelas": "9B2025",
+            "nama_kelas": "IX B"
+        },
+        {
+            "kode_kelas": "9C2025",
+            "nama_kelas": "IX C"
+        }
+    ]
+}

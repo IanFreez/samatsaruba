@@ -1,0 +1,382 @@
+GET
+https://ianono.my.id/siswa
+
+Param :
+page
+
+Ex :
+https://ianono.my.id/siswa?page=1
+
+Return :
+{
+    "success": true,
+    "data": [
+        {
+            "nis": 1000,
+            "kode_kelas": "9B2025",
+            "nisn": "3751100",
+            "nama": "Budi Saputra",
+            "alamat": "Jl. Dahlia No. 61, Desa Banjarbendo, Sidoarjo",
+            "nama_wali": "Ratna Pratama",
+            "notelp_wali": "622473856410",
+            "tahun_masuk": 2023,
+            "tempat_lahir": "Sidoarjo",
+            "tanggal_lahir": "2009-12-08T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Dahlia No. 61, Desa Banjarbendo, Sidoarjo",
+            "pekerjaan_wali": "PNS",
+            "gender": "L"
+        },
+        {
+            "nis": 1001,
+            "kode_kelas": "8E2025",
+            "nisn": "3751101",
+            "nama": "Rizky Susanto",
+            "alamat": "Jl. Mawar No. 80, Desa Sekardangan, Sidoarjo",
+            "nama_wali": "Joko Setiawan",
+            "notelp_wali": "624420274616",
+            "tahun_masuk": 2024,
+            "tempat_lahir": "Malang",
+            "tanggal_lahir": "2010-12-16T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Mawar No. 80, Desa Sekardangan, Sidoarjo",
+            "pekerjaan_wali": "Karyawan Swasta",
+            "gender": "L"
+        },
+        {
+            "nis": 1002,
+            "kode_kelas": "8B2025",
+            "nisn": "3751102",
+            "nama": "Farhan Wijaya",
+            "alamat": "Jl. Mawar No. 109, Desa Sekardangan, Sidoarjo",
+            "nama_wali": "Siti Handayani",
+            "notelp_wali": "622549103343",
+            "tahun_masuk": 2024,
+            "tempat_lahir": "Pasuruan",
+            "tanggal_lahir": "2010-10-03T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Mawar No. 109, Desa Sekardangan, Sidoarjo",
+            "pekerjaan_wali": "Pedagang",
+            "gender": "L"
+        },
+        {
+            "nis": 1003,
+            "kode_kelas": "9A2025",
+            "nisn": "3751103",
+            "nama": "Andi Setiawan",
+            "alamat": "Jl. Flamboyan No. 98, Desa Sidokare, Sidoarjo",
+            "nama_wali": "Ratna Pratama",
+            "notelp_wali": "628305818787",
+            "tahun_masuk": 2023,
+            "tempat_lahir": "Sidoarjo",
+            "tanggal_lahir": "2009-10-01T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Flamboyan No. 98, Desa Sidokare, Sidoarjo",
+            "pekerjaan_wali": "PNS",
+            "gender": "L"
+        },
+        {
+            "nis": 1004,
+            "kode_kelas": "9B2025",
+            "nisn": "3751104",
+            "nama": "Dimas Saputra",
+            "alamat": "Jl. Flamboyan No. 121, Desa Sidokare, Sidoarjo",
+            "nama_wali": "Bambang Handayani",
+            "notelp_wali": "621680073367",
+            "tahun_masuk": 2023,
+            "tempat_lahir": "Sidoarjo",
+            "tanggal_lahir": "2009-04-20T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Flamboyan No. 121, Desa Sidokare, Sidoarjo",
+            "pekerjaan_wali": "PNS",
+            "gender": "L"
+        },
+        {
+            "nis": 1005,
+            "kode_kelas": "8C2025",
+            "nisn": "3751105",
+            "nama": "Indah Lestari",
+            "alamat": "Jl. Dahlia No. 103, Desa Banjarbendo, Sidoarjo",
+            "nama_wali": "Agus Handayani",
+            "notelp_wali": "626276865246",
+            "tahun_masuk": 2024,
+            "tempat_lahir": "Malang",
+            "tanggal_lahir": "2010-04-14T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Dahlia No. 103, Desa Banjarbendo, Sidoarjo",
+            "pekerjaan_wali": "Karyawan Swasta",
+            "gender": "P"
+        },
+        {
+            "nis": 1006,
+            "kode_kelas": "8D2025",
+            "nisn": "3751106",
+            "nama": "Siti Pratama",
+            "alamat": "Jl. Mawar No. 131, Desa Sekardangan, Sidoarjo",
+            "nama_wali": "Tono Lestari",
+            "notelp_wali": "622156456374",
+            "tahun_masuk": 2024,
+            "tempat_lahir": "Sidoarjo",
+            "tanggal_lahir": "2010-04-08T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Mawar No. 131, Desa Sekardangan, Sidoarjo",
+            "pekerjaan_wali": "PNS",
+            "gender": "P"
+        },
+        {
+            "nis": 1007,
+            "kode_kelas": "7B2025",
+            "nisn": "3751107",
+            "nama": "Dimas Lestari",
+            "alamat": "Jl. Mawar No. 75, Desa Sekardangan, Sidoarjo",
+            "nama_wali": "Siti Lestari",
+            "notelp_wali": "625266636149",
+            "tahun_masuk": 2025,
+            "tempat_lahir": "Sidoarjo",
+            "tanggal_lahir": "2011-09-23T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Mawar No. 75, Desa Sekardangan, Sidoarjo",
+            "pekerjaan_wali": "Wiraswasta",
+            "gender": "L"
+        },
+        {
+            "nis": 1008,
+            "kode_kelas": "9C2025",
+            "nisn": "3751108",
+            "nama": "Ilham Saputra",
+            "alamat": "Jl. Melati No. 25, Desa Pucang, Sidoarjo",
+            "nama_wali": "Bambang Susanto",
+            "notelp_wali": "627833641350",
+            "tahun_masuk": 2023,
+            "tempat_lahir": "Sidoarjo",
+            "tanggal_lahir": "2009-09-12T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Melati No. 25, Desa Pucang, Sidoarjo",
+            "pekerjaan_wali": "PNS",
+            "gender": "L"
+        },
+        {
+            "nis": 1009,
+            "kode_kelas": "7B2025",
+            "nisn": "3751109",
+            "nama": "Putri Susanto",
+            "alamat": "Jl. Flamboyan No. 86, Desa Sidokare, Sidoarjo",
+            "nama_wali": "Tono Wijaya",
+            "notelp_wali": "622983334137",
+            "tahun_masuk": 2025,
+            "tempat_lahir": "Mojokerto",
+            "tanggal_lahir": "2011-09-03T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Flamboyan No. 86, Desa Sidokare, Sidoarjo",
+            "pekerjaan_wali": "PNS",
+            "gender": "P"
+        },
+        {
+            "nis": 1010,
+            "kode_kelas": "7A2025",
+            "nisn": "3751110",
+            "nama": "Farhan Rahmawati",
+            "alamat": "Jl. Melati No. 93, Desa Pucang, Sidoarjo",
+            "nama_wali": "Tono Pratama",
+            "notelp_wali": "627302441828",
+            "tahun_masuk": 2025,
+            "tempat_lahir": "Sidoarjo",
+            "tanggal_lahir": "2011-09-20T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Melati No. 93, Desa Pucang, Sidoarjo",
+            "pekerjaan_wali": "Pedagang",
+            "gender": "L"
+        },
+        {
+            "nis": 1011,
+            "kode_kelas": "8E2025",
+            "nisn": "3751111",
+            "nama": "Andi Susanto",
+            "alamat": "Jl. Melati No. 141, Desa Pucang, Sidoarjo",
+            "nama_wali": "Siti Pratama",
+            "notelp_wali": "626670939849",
+            "tahun_masuk": 2024,
+            "tempat_lahir": "Sidoarjo",
+            "tanggal_lahir": "2010-11-05T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Melati No. 141, Desa Pucang, Sidoarjo",
+            "pekerjaan_wali": "Guru",
+            "gender": "L"
+        },
+        {
+            "nis": 1012,
+            "kode_kelas": "8A2025",
+            "nisn": "3751112",
+            "nama": "Indah Saputra",
+            "alamat": "Jl. Dahlia No. 50, Desa Banjarbendo, Sidoarjo",
+            "nama_wali": "Siti Setiawan",
+            "notelp_wali": "628664988171",
+            "tahun_masuk": 2024,
+            "tempat_lahir": "Pasuruan",
+            "tanggal_lahir": "2010-02-20T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Dahlia No. 50, Desa Banjarbendo, Sidoarjo",
+            "pekerjaan_wali": "PNS",
+            "gender": "P"
+        },
+        {
+            "nis": 1013,
+            "kode_kelas": "7D2025",
+            "nisn": "3751113",
+            "nama": "Ayu Saputra",
+            "alamat": "Jl. Melati No. 77, Desa Pucang, Sidoarjo",
+            "nama_wali": "Tono Setiawan",
+            "notelp_wali": "628801808296",
+            "tahun_masuk": 2025,
+            "tempat_lahir": "Mojokerto",
+            "tanggal_lahir": "2011-12-04T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Melati No. 77, Desa Pucang, Sidoarjo",
+            "pekerjaan_wali": "PNS",
+            "gender": "P"
+        },
+        {
+            "nis": 1014,
+            "kode_kelas": "7B2025",
+            "nisn": "3751114",
+            "nama": "Ilham Rahmawati",
+            "alamat": "Jl. Melati No. 140, Desa Pucang, Sidoarjo",
+            "nama_wali": "Tono Susanto",
+            "notelp_wali": "621019544016",
+            "tahun_masuk": 2025,
+            "tempat_lahir": "Pasuruan",
+            "tanggal_lahir": "2011-12-23T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Melati No. 140, Desa Pucang, Sidoarjo",
+            "pekerjaan_wali": "Karyawan Swasta",
+            "gender": "L"
+        },
+        {
+            "nis": 1015,
+            "kode_kelas": "7C2025",
+            "nisn": "3751115",
+            "nama": "Putri Santoso",
+            "alamat": "Jl. Melati No. 53, Desa Pucang, Sidoarjo",
+            "nama_wali": "Tono Wijaya",
+            "notelp_wali": "628560345602",
+            "tahun_masuk": 2025,
+            "tempat_lahir": "Sidoarjo",
+            "tanggal_lahir": "2011-01-23T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Melati No. 53, Desa Pucang, Sidoarjo",
+            "pekerjaan_wali": "PNS",
+            "gender": "P"
+        },
+        {
+            "nis": 1016,
+            "kode_kelas": "9B2025",
+            "nisn": "3751116",
+            "nama": "Andi Pratama",
+            "alamat": "Jl. Melati No. 61, Desa Pucang, Sidoarjo",
+            "nama_wali": "Yuni Pratama",
+            "notelp_wali": "627768207695",
+            "tahun_masuk": 2023,
+            "tempat_lahir": "Malang",
+            "tanggal_lahir": "2009-07-27T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Melati No. 61, Desa Pucang, Sidoarjo",
+            "pekerjaan_wali": "Karyawan Swasta",
+            "gender": "L"
+        },
+        {
+            "nis": 1017,
+            "kode_kelas": "7B2025",
+            "nisn": "3751117",
+            "nama": "Yoga Setiawan",
+            "alamat": "Jl. Flamboyan No. 116, Desa Sidokare, Sidoarjo",
+            "nama_wali": "Joko Saputra",
+            "notelp_wali": "624457483515",
+            "tahun_masuk": 2025,
+            "tempat_lahir": "Sidoarjo",
+            "tanggal_lahir": "2011-04-01T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Flamboyan No. 116, Desa Sidokare, Sidoarjo",
+            "pekerjaan_wali": "PNS",
+            "gender": "L"
+        },
+        {
+            "nis": 1018,
+            "kode_kelas": "8D2025",
+            "nisn": "3751118",
+            "nama": "Indah Wijaya",
+            "alamat": "Jl. Mawar No. 86, Desa Sekardangan, Sidoarjo",
+            "nama_wali": "Joko Pratama",
+            "notelp_wali": "625158037557",
+            "tahun_masuk": 2024,
+            "tempat_lahir": "Sidoarjo",
+            "tanggal_lahir": "2010-09-15T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Mawar No. 86, Desa Sekardangan, Sidoarjo",
+            "pekerjaan_wali": "Karyawan Swasta",
+            "gender": "P"
+        },
+        {
+            "nis": 1019,
+            "kode_kelas": "7C2025",
+            "nisn": "3751119",
+            "nama": "Indah Lestari",
+            "alamat": "Jl. Kenanga No. 20, Desa Magersari, Sidoarjo",
+            "nama_wali": "Hadi Wijaya",
+            "notelp_wali": "627168672521",
+            "tahun_masuk": 2025,
+            "tempat_lahir": "Sidoarjo",
+            "tanggal_lahir": "2011-05-23T17:00:00.000Z",
+            "foto": "green_box_blob",
+            "status": "Aktif",
+            "alamat_wali": "Jl. Kenanga No. 20, Desa Magersari, Sidoarjo",
+            "pekerjaan_wali": "Guru",
+            "gender": "P"
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "pageSize": 20,
+        "total": 400,
+        "totalPages": 20
+    }
+}
+
+GET
+https://ianono.my.id/siswa/gender
+
+Return :
+{
+    "success": true,
+    "summary": {
+        "L": 198,
+        "P": 202
+    }
+}
+
+GET
+https://ianono.my.id/siswa/count-active
+
+Return :
+{
+    "success": true,
+    "total_siswa_aktif": 398
+}

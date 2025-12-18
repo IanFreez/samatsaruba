@@ -1,0 +1,359 @@
+GET
+https://ianono.my.id/nilai/siswa/
+
+Param : 
+nis -> taruh habisnya endpoint
+
+tahun_ajar
+semester
+
+Ex :
+https://ianono.my.id/nilai/siswa/1013?tahun_ajar=2025/2026&semester=Gasal
+
+Return :
+{
+    "success": true,
+    "data": [
+        {
+            "id_nilai": 1,
+            "kode_mapel": "B002",
+            "nama_mapel": "Bahasa Indonesia",
+            "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+            "nama": "FITA AFIFATUR ROSIDAH, S.Pd.",
+            "nilai_sikap": "85.00",
+            "nilai_uts": "88.00",
+            "nilai_uas": "91.00",
+            "kkm": "75.00",
+            "nilai_akhir": "89.5000000000000000",
+            "predikat": "B"
+        }
+    ],
+    "summary": {
+        "jumlah_mapel": 1,
+        "rata_rata": "89.50"
+    }
+}
+
+GET
+https://ianono.my.id/nilai/rekap
+
+Param :
+
+tahun_ajar
+semester
+kode_kelas
+
+Ex :
+https://ianono.my.id/nilai/rekap?tahun_ajar=2025/2026&semester=Gasal&kode_kelas=7D2025
+
+Return :
+{
+    "success": true,
+    "data": [
+        {
+            "nis": 1021,
+            "nama": "Andi Santoso",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1136,
+            "nama": "Aris Lestari",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1203,
+            "nama": "Aris Lestari",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1299,
+            "nama": "Aris Wijaya",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1288,
+            "nama": "Ayu Lestari",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1013,
+            "nama": "Ayu Saputra",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "89.50",
+            "predikat_umum": "B"
+        },
+        {
+            "nis": 1227,
+            "nama": "Bella Saputra",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1233,
+            "nama": "Bella Susanto",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1155,
+            "nama": "Bella Wijaya",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1027,
+            "nama": "Budi Santoso",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1334,
+            "nama": "Dewi Pratama",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1327,
+            "nama": "Dimas Rahmawati",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1209,
+            "nama": "Dimas Susanto",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1169,
+            "nama": "Fajar Saputra",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1253,
+            "nama": "Farhan Rahmawati",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1230,
+            "nama": "Ilham Pratama",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1276,
+            "nama": "Ilham Santoso",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1267,
+            "nama": "Ilham Setiawan",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1266,
+            "nama": "Indah Utami",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1220,
+            "nama": "Lia Lestari",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1033,
+            "nama": "Lia Lestari",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1080,
+            "nama": "Lia Setiawan",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1202,
+            "nama": "Nadia Saputra",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1338,
+            "nama": "Nadia Wijaya",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1319,
+            "nama": "Nina Utami",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1035,
+            "nama": "Putri Utami",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1386,
+            "nama": "Rafi Saputra",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1344,
+            "nama": "Rafi Susanto",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1265,
+            "nama": "Rafi Utami",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1194,
+            "nama": "Rafi Wijaya",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1162,
+            "nama": "Rizky Rahmawati",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1291,
+            "nama": "Rizky Rahmawati",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1077,
+            "nama": "Rizky Saputra",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        },
+        {
+            "nis": 1313,
+            "nama": "Siti Wijaya",
+            "kode_kelas": "7D2025",
+            "nilai_akhir_rata2": "0.00",
+            "predikat_umum": "D"
+        }
+    ]
+}
+
+POST
+https://ianono.my.id/nilai/add
+
+Body :
+{
+  "nis": 1013,
+  "kode_mapel": "B002",
+  "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+  "tahun_ajar": "2025/2026",
+  "semester": "Gasal",
+  "nilai_sikap": 85,
+  "nilai_uts": 88,
+  "nilai_uas": 91,
+  "kkm": 75
+}
+
+Return :
+{
+    "success": true,
+    "data": {
+        "id_nilai": 1,
+        "nis": 1013,
+        "kode_mapel": "B002",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "tahun_ajar": "2025/2026",
+        "semester": "Gasal",
+        "nilai_sikap": "85.00",
+        "nilai_uts": "88.00",
+        "nilai_uas": "91.00",
+        "kkm": "75.00"
+    }
+}
+
+PUT
+https://ianono.my.id/nilai/
+
+id_nilai -> taruh setelah endpoint
+
+Ex : 
+https://ianono.my.id/nilai/1
+
+Body :
+{
+    "nilai_sikap" : 90,
+    "nilai_uts" : 90,
+    "nilai_uas" : 90,
+    "kkm" : 75,
+    "id_guru" : "e64511c9-7a24-41ed-a7f5-88b698726a96"
+}
+
+Return :
+{
+    "success": true,
+    "data": {
+        "id_nilai": 1,
+        "nis": 1013,
+        "kode_mapel": "B002",
+        "id_guru": "e64511c9-7a24-41ed-a7f5-88b698726a96",
+        "tahun_ajar": "2025/2026",
+        "semester": "Gasal",
+        "nilai_sikap": "90.00",
+        "nilai_uts": "90.00",
+        "nilai_uas": "90.00",
+        "kkm": "75.00"
+    }
+}
