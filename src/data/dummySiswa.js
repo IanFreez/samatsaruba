@@ -1,0 +1,16 @@
+export const dummySiswa = {
+    nama: "Jeki Gunawan",
+    noinduk: "22415645123",
+    nisn: "1234567890",
+    tempatLahir: "Surabaya",
+    tanggalLahir: "2008-05-12",
+    jenisKelamin: "Laki-Laki",
+    alamat: "Jl. Merdeka No.1",
+    kelas: "7A",
+    semester: "gasal",
+    tahunMasuk: "2022",
+    waliMurid: "Budi",
+    telpWaliMurid: "0895xxx",
+    waliKelas: "Pak Andi",
+    telpWaliKelas: "0812xxx",
+  }
