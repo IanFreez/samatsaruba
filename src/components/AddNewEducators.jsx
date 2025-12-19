@@ -7,7 +7,7 @@ export default function AddNewEductor({ closeForm }) {
     <form className="w-[50%] h-max p-6 bg-white shadow-xl rounded-xl space-y-3">
       {/* header form */}
       <div className="flex justify-between w-full mb-7">
-        <h2 className="text-lg font-medium">Tambah Data Pengguna</h2>
+        <h2 className="text-lg font-medium">Tambah Data Guru</h2>
         <X onClick={closeForm} className="cursor-pointer" strokeWidth={1.5} />
       </div>
      

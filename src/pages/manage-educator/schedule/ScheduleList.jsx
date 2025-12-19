@@ -1,24 +1,3 @@
-// import { useState } from "react";
-// import HeaderContent from "../../../components/AdminComponent/HeaderContent";
-// import UniversalTable from "../../../components/UniversalTable";
-
-// export default function ScheduleList() {
-//  
-
-//   return (
-//     <div className="p-6 w-full space-y-3">
-//      
-      
-
-//       <div className="w-full h-full p-3 bg-white border border-black/10 rounded-lg">
-//         <HeaderContent content={"scheduleList"} />
-//         {/* <UniversalTable/> */}
-       
-//       </div>
-//     </div>
-//   );
-// }
-
 import { Link, useNavigate } from "react-router-dom"
 import { useState } from "react"
 import HeaderContent from "../../../components/AdminComponent/HeaderContent"
@@ -28,12 +7,14 @@ import {  dataEducatorsColumns } from "../../../config/dataStudentsColumns"
 import { dummyListEducators } from "../../../data/dummyListStudent"
 import { SquarePen, Trash2 } from "lucide-react"
 import ConfirmDelete from "../../../components/ConfirmDelete"
-import AddNewEductor from "../../../components/AddNewEducators"
 import WeekDatePicker from "../../../components/WeekDatePicker";
-
+import AddNewSchedule from "../../../components/AddNewSchedule"
+import SuccessMassage from "../../../components/SuccessMassage"
 
 export default function ScheduleList() {
-   const [selectedDate, setSelectedDate] = useState(null);
+  const [selectedDate, setSelectedDate] = useState(null);
+  const [showSuccess, setShowSuccess] = useState(false)
+
   const [page, setPage] = useState(1)
   const [showConfirmDelete, setShowConfirmDelete] = useState(false)
   const [showFormAddData, setShowFormAddData] = useState(false)
@@ -80,6 +61,15 @@ export default function ScheduleList() {
       </div>
     ),
   )
+
+  const handleSubmit = () => {
+    setShowFormAddData(false)
+    setShowSuccess(true)
+      setTimeout(() => {
+    setShowSuccess(false)
+  }, 3000) 
+  }
+
   // handledelete data
   const handleDeleteData = (data) => {
     setShowConfirmDelete(false)
@@ -124,9 +114,21 @@ export default function ScheduleList() {
 
       {showFormAddData && (
         <div className="fixed w-screen h-screen top-0 left-0 right-0 bg-black/50 z-50 flex items-center justify-center">
-        <AddNewEductor closeForm={()=> setShowFormAddData(false)}/>
+        <AddNewSchedule closeForm={()=> setShowFormAddData(false)} onSubmit={handleSubmit}/>
       </div>
       )}
+
+       {/* Success Notification */}
+            <div
+              className={`w-full absolute transition-all duration-300 ease-in-out ${
+                showSuccess ? "top-18 opacity-100" : "top-10 opacity-0"
+              }`}
+            >
+              <SuccessMassage
+                label="Data berhasil diperbarui"
+                handleClose={() => setShowSuccess(false)}
+              />
+            </div>
     </div>
   )
 }

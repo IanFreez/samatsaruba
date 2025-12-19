@@ -22,7 +22,7 @@ export function AuthProvider({ children }) {
           console.log("role:", roleRes.data)
         } catch (error) {
           console.error("Failed fetching role or token:", error)
-          setRole("admin") 
+          setRole(null) 
         }
       } else {
         setUser(null)

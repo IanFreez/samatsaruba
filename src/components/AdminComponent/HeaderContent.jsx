@@ -185,7 +185,7 @@ export default function HeaderContent({ openForm, content, action, actionState }
 
         )}
         {/* import csv */}
-        {content == "listPresenceStudent" && (
+        {(content == "listPresenceStudent" || content == "educatorPresence") && (
           <div
             className="flex items-center gap-2 px-4 py-2 bg-[#12BA44] text-white rounded cursor-pointer text-xs hover:bg-[#0F9E48]"
             onClick={() => fileInputRef.current.click()} // trigger click
@@ -210,7 +210,7 @@ export default function HeaderContent({ openForm, content, action, actionState }
       </div>
       {/* Custom Filter */}
       {(content == "studentPresence-reports" ||
-        content == "teacherPresence-reports" || content == "listPresenceStudent") && (
+        content == "teacherPresence-reports" || content == "listPresenceStudent" || content == "educatorPresence") && (
         <div className="flex items-center flex-wrap gap-4">
           {/* Tanggal */}
           <CustomFilter

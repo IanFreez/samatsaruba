@@ -3,7 +3,7 @@
 import Navbar from "../components/Navbar"
 import Header from "../components/Header"
 import HeaderContent from "../components/AdminComponent/HeaderContent"
-import UniTable from "../components/UniTable"
+import UniversalTable from "../components/UniversalTable"
 import Pagination from "../components/Pagination"
 import AddNewAccount from "../components/AdminComponent/AddNewAccount"
 import { dummyUsers } from "../data/dummyUsers"

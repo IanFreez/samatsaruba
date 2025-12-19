@@ -16,7 +16,7 @@ const stepRequiredFields = {
   3: ["namaWaliMurid", "pekerjaanWaliMurid", "whatsappWaliMurid", "alamatWaliMurid"],
 };
 
-export default function FormAddStudent({ onClose }) {
+export default function FormAddStudent({ onClose, onSubmit }) {
   const [step, setStep] = useState(1);
 
   const [formData, setFormData] = useState({
@@ -65,11 +65,7 @@ export default function FormAddStudent({ onClose }) {
     setStep(step + 1);
   };
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    console.log("SUBMIT:", formData);
-    // bisa kirim ke backend
-  };
+  
 
   return (
     <div className="w-full max-w-3xl bg-white rounded-xl shadow-xl p-6">
@@ -97,7 +93,7 @@ export default function FormAddStudent({ onClose }) {
       </div>
 
       {/* FORM */}
-      <form onSubmit={handleSubmit} className="space-y-6 w-full">
+      <form onSubmit={onSubmit} className="space-y-6 w-full">
         {step === 1 && (
           <StepIdentity formData={formData} onChange={handleChange} />
         )}

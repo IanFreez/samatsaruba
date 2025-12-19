@@ -8,12 +8,14 @@ import { dummyListStudents } from "../../../data/dummyListStudent"
 import { SquarePen, Trash2 } from "lucide-react"
 import ConfirmDelete from "../../../components/ConfirmDelete"
 import FormAddStudent from "../../../components/FormAddStudent"
+import SuccessMassage from "../../../components/SuccessMassage"
 
 export default function BiodataList() {
   const [page, setPage] = useState(1)
   const [showConfirmDelete, setShowConfirmDelete] = useState(false)
   const [showFormAddData, setShowFormAddData] = useState(false)
   const [selectedData, setSelectedData] = useState(null)
+  const [showSuccess, setShowSuccess] = useState(false)
   const perPage = 10
     const totalPages = Math.ceil(dummyListStudents.length / perPage)
   const paginatedData = dummyListStudents.slice((page - 1) * perPage, page * perPage)
@@ -61,6 +63,14 @@ export default function BiodataList() {
     setShowConfirmDelete(false)
     console.log(data.nama + "dihapus") 
   }
+
+  const handleSubmit = () => {
+    setShowFormAddData(false)
+    setShowSuccess(true)
+      setTimeout(() => {
+    setShowSuccess(false)
+  }, 3000) 
+  }
   return (
     <div className="w-full h-full">
       {/* Main content */}
@@ -99,9 +109,20 @@ export default function BiodataList() {
 
       {showFormAddData && (
         <div className="fixed w-screen h-screen top-0 left-0 right-0 bg-black/50 z-50 flex items-center justify-center">
-        <FormAddStudent onClose={()=> setShowFormAddData(false)}/>
+        <FormAddStudent onClose={()=> setShowFormAddData(false)} onSubmit={handleSubmit}/>
       </div>
       )}
+      {/* Success Notification */}
+            <div
+              className={`w-full absolute transition-all duration-300 ease-in-out ${
+                showSuccess ? "top-18 opacity-100" : "top-10 opacity-0"
+              }`}
+            >
+              <SuccessMassage
+                label="Data berhasil diperbarui"
+                handleClose={() => setShowSuccess(false)}
+              />
+            </div>
     </div>
   )
 }

@@ -34,7 +34,7 @@ export default function UniversalTable({ columns, data }) {
 
                   if (col.status) {
                     return (
-                      <td key={colIdx} className="px-4 py-3">
+                      <td key={colIdx} className="px-4 py-3 overflow-visible relative">
                         {col.status(value, row, rowIndex)}
                       </td>
                     )
